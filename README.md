@@ -7,7 +7,7 @@
 This repository holds the setup files for the **hosted** Drisp MCP server. There is nothing to install or run:
 
 ```
-https://drint.io/drisp/mcp
+https://drisp.drint.io/mcp
 ```
 
 - Transport: Streamable HTTP
@@ -25,12 +25,12 @@ https://drint.io/drisp/mcp
 
 ### Claude (claude.ai, Claude Desktop)
 
-Settings → Connectors → **Add custom connector** → URL `https://drint.io/drisp/mcp`.
+Settings → Connectors → **Add custom connector** → URL `https://drisp.drint.io/mcp`.
 
 ### Claude Code
 
 ```bash
-claude mcp add --transport http drisp https://drint.io/drisp/mcp
+claude mcp add --transport http drisp https://drisp.drint.io/mcp
 ```
 
 Or install it as a plugin from this repository:
@@ -42,7 +42,7 @@ Or install it as a plugin from this repository:
 
 ### ChatGPT
 
-Settings → Apps & Connectors → Advanced → Developer mode → **Create** → MCP server URL `https://drint.io/drisp/mcp`, no authentication.
+Settings → Apps & Connectors → Advanced → Developer mode → **Create** → MCP server URL `https://drisp.drint.io/mcp`, no authentication.
 
 ### Cursor
 
@@ -51,19 +51,19 @@ Add to `~/.cursor/mcp.json`:
 ```json
 {
   "mcpServers": {
-    "drisp": { "url": "https://drint.io/drisp/mcp" }
+    "drisp": { "url": "https://drisp.drint.io/mcp" }
   }
 }
 ```
 
 ### VS Code (GitHub Copilot)
 
-Command Palette → **MCP: Add Server** → HTTP → `https://drint.io/drisp/mcp`. Or add to `.vscode/mcp.json`:
+Command Palette → **MCP: Add Server** → HTTP → `https://drisp.drint.io/mcp`. Or add to `.vscode/mcp.json`:
 
 ```json
 {
   "servers": {
-    "drisp": { "type": "http", "url": "https://drint.io/drisp/mcp" }
+    "drisp": { "type": "http", "url": "https://drisp.drint.io/mcp" }
   }
 }
 ```
@@ -80,12 +80,12 @@ Add to `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.drisp]
-url = "https://drint.io/drisp/mcp"
+url = "https://drisp.drint.io/mcp"
 ```
 
 ### Windsurf, Cline, Kiro, goose and other clients
 
-Use any "remote / Streamable HTTP server" option with the URL `https://drint.io/drisp/mcp`. No headers and no key are needed.
+Use any "remote / Streamable HTTP server" option with the URL `https://drisp.drint.io/mcp`. No headers and no key are needed.
 ## Try it
 
 - "Put this screenshot of my app on an iPhone 17 Pro." (attach or link the screenshot)

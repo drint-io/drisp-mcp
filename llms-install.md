@@ -9,7 +9,7 @@ Drisp is a hosted MCP server. There is nothing to clone, build or install, it ne
   "mcpServers": {
     "drisp": {
       "type": "streamableHttp",
-      "url": "https://drint.io/drisp/mcp"
+      "url": "https://drisp.drint.io/mcp"
     }
   }
 }

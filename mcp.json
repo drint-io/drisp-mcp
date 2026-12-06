@@ -3,7 +3,7 @@
   "mcpServers": {
     "drisp": {
       "type": "streamable-http",
-      "url": "https://drint.io/drisp/mcp"
+      "url": "https://drisp.drint.io/mcp"
     }
   }
 }

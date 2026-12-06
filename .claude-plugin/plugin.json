@@ -1,6 +1,6 @@
 {
   "name": "drisp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Device mockups in Claude Code: put an app or website screenshot on an iPhone, iPad, MacBook, Apple Watch or monitor, rendered in 3D, and get a PNG.",
   "author": { "name": "Drint", "email": "support@drint.io", "url": "https://drint.io" },
   "homepage": "https://drint.io/drisp",
